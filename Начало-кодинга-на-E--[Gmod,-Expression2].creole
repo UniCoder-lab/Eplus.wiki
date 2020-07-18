@@ -1,0 +1,52 @@
+# Начало
+Для начало вам надо запомнить библиотеки которые имеется: 
+---------------------
+Библиотека "other":
+
+{{{
+  other( "math.lib" ) ~ математические вычисления
+  other( "timer.lib" ) ~ облегченный таймер
+  other( "http.lib" ) ~ работа с http
+  other( "colorama.lib" ) ~ цвета 
+  other( "data.lib" ) ~ работа с временем 
+  other( "launlang.lib" ) ~ язык для простых задач
+  other( "sound.lib" ) ~ облегченная работа с URLSOUND
+  other( "string.lib" ) ~ сокращение toString() на ts()
+  other( "standartpack.lib" ) ~ пак в котором входит: math.lib, http.lib, colorama.lib
+}}}
+----------------------
+библиотека "dataAsset":
+
+{{{ dataAsset( "fileSQL" ) }}}
+----------------------
+библиотека "ePlus": 
+
+{{{
+  include( "mes.lib" ) ~ дополнение для print
+  include( "find.lib" ) ~ делает упрощение findIcnludeClass()
+  include( "rand.lib" ) ~ псевдо-рандом
+  include( "ranger.lib" ) ~ добавляет проверку на рангер в воздухе
+  include( "autoconnectegp" ) ~ авто-подключение к egp
+}}}
+----------------------
+Что можно написать на **E+**
+
+Базу данных с использованием библиотеки "fileSQL.lib" пример: {{https://i.imgur.com/Gud9Kae.png|https://i.imgur.com/Gud9Kae.png}}
+
+Вывод: 
+
+{{https://i.imgur.com/YD4N5M2.png}} 
+
+В файле:
+
+ {{https://i.imgur.com/hSq6L23.png}}
+----------------------------
+Работа с таймерами вы можете теперь не инициализировать а потом использовать "clk" а все сразу пример: 
+
+{{https://i.imgur.com/7E1XG8N.png}}
+
+
+{{{
+**  sleep( ID, Time ) ~ ID Это айди таймера, Time измеряется в секундах  **
+**  stopSleep( ID ) ~ остановить таймер вы должны написать активный ID таймера  **
+}}}
