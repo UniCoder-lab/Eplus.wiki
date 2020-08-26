@@ -12,4 +12,4 @@
 
 Скачать: [Google Drive](https://drive.google.com/file/d/1xEOlelIg1xMz_a4GEn2vfzy_CRLzHjZn/view?usp=sharing)
 
-Вам надо зайди в корневую папку игры, и выполняйте последовательность: garrysmod->data->expression2->создать папку под именем "**lib**"->положить файлы из zip
+Вам надо зайди в корневую папку игры, и выполняйте последовательность: garrysmod -> data -> expression2 -> удачнего кодинга 👍 
